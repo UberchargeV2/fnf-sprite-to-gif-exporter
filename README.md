@@ -10,6 +10,7 @@ It works with:
 - **Psych Engine**
 - **Kade Engine**
 - **FPS Plus**
+- *It may work with other engines too but no guarantees!*
 
 > 🛠️ **Important:** You need to set the correct engine in the `SCRIPT_CONFIG.txt` file provided in the ZIP.
 
